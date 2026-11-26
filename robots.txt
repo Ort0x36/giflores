@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://giflores.vercel.app/sitemap.xml
